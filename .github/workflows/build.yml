@@ -1,0 +1,24 @@
+name: Build LiveDesktop x64
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: LiveDesktop-1.1.1-Source
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install compiler
+        run: sudo apt-get update && sudo apt-get install -y build-essential nasm xz-utils zip unzip binutils-mingw-w64-x86-64 gcc-mingw-w64-x86-64-posix g++-mingw-w64-x86-64-posix
+      - name: Compile
+        run: chmod +x build.sh ffmpeg.sh package.sh && JOBS=2 ./build.sh all build/test.exe
+      - name: Package
+        run: bash package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LiveDesktop-1.1.1-x64
+          path: LiveDesktop-1.1.1-Source/dist/
