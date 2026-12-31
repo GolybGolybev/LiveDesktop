@@ -1,0 +1,51 @@
+PASS H.264 decoder offers D3D11 output format
+PASS user game name detection
+PASS enable auto-hide and preserve other shell flags
+PASS keep restoration pending when Explorer unavailable
+PASS restore original taskbar after reconnection
+PASS preserve pre-existing auto-hide
+PASS coverage at all four corners for all display modes
+PASS local paths, references, deduplication
+PASS atomic configuration roundtrip
+PASS reject truncated import without changing library
+PASS index repair after removal
+file check.avi frames=5 error=0
+PASS decode, 480p scaling, audio track
+file check.mov frames=5 error=0
+PASS decode, 480p scaling, audio track
+file check.mkv frames=5 error=0
+PASS decode, 480p scaling, audio track
+file check.webm frames=5 error=0
+PASS decode, 480p scaling, audio track
+file Тест 60.mp4 frames=5 error=0
+PASS decode, 480p scaling, audio track
+PASS missing video handled
+PASS corrupt video handled
+PASS asynchronous preview frame
+PASS play with audio
+loop=1 frames=23 audio=80 elapsed=1.39615
+PASS continuous loop, FPS cap
+PASS waveOut opened, audio writes accepted
+PASS fade finishes, muted audio writes stop
+PASS pause stops presentation
+PASS seek while paused
+PASS resume + LOW + effects
+PASS monochrome pixel check
+PASS 150% playback reaches next loop
+PASS surface cleanup preserves test parent
+PASS 4K source and preset output dimensions
+PASS POTATO bypasses enabled effects
+profile=0 size=853x480 dt=1.50146 frames=22 CPU_ms=990
+PASS presented FPS within profile budget
+PASS 4K source and preset output dimensions
+profile=1 size=1280x720 dt=1.5018 frames=30 CPU_ms=990
+PASS presented FPS within profile budget
+PASS 4K source and preset output dimensions
+profile=2 size=1920x1080 dt=1.50337 frames=46 CPU_ms=1410
+PASS presented FPS within profile budget
+PASS 4K source and preset output dimensions
+profile=3 size=3840x2160 dt=1.50341 frames=38 CPU_ms=2080
+PASS presented FPS within profile budget
+PASS automatic decoder selection with software fallback
+hardware=0
+FAILURES 0
